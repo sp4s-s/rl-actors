@@ -1,8 +1,3 @@
-"""
-Training script for RL Actors - Multi-Agent Hidden-Role Grid World with MuZero.
-Optimized for 98% GPU utilization on single GPU.
-"""
-
 import argparse
 import os
 import sys
